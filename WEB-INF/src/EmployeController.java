@@ -1,14 +1,12 @@
-package controller;
 
-import src.ClassAnnotation;
-import src.UrlAnnotation;
 
 /**
- * Controller d'exemple.
- * @ClassAnnotation => marque la classe pour qu'elle soit detectee au scan.
- * @UrlAnnotation   => associe une URL a chaque methode.
+ * Controller de test place directement dans le package "src".
+ * @Controller     : detecte au scan par le FrontServlet.
+ * @UrlAnnotation  : associe une URL a la methode.
+ * (Controller et UrlAnnotation sont dans le meme package "src" -> pas d'import.)
  */
-@ClassAnnotation
+@Controller("")
 public class EmployeController {
 
     @UrlAnnotation("/employe/list")
